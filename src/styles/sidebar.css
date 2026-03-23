@@ -1,0 +1,158 @@
+.sidebar-topbar {
+  background: #515f84;
+  height: 70px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  position: relative;
+  z-index: 11;
+}
+
+.sidebar-topbar .headerText {
+  margin-left: 1rem;
+  text-align: left;
+  color: #fff;
+}
+
+.sidebar-nav-icon {
+  margin-left: 2rem;
+  font-size: 2rem;
+  height: 80px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  text-decoration: none;
+  color: inherit;
+}
+
+.sidebar-icon-button {
+  background: transparent;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  font: inherit;
+}
+
+.sidebar-user-trigger {
+  margin-left: auto;
+  margin-right: 1rem;
+  position: relative;
+}
+
+.sidebar-nav-panel {
+  background: #515f84;
+  width: 250px;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  position: fixed;
+  top: 0;
+  transition: 350ms;
+  z-index: 10;
+}
+
+.sidebar-nav-panel.is-open {
+  left: 0;
+}
+
+.sidebar-nav-panel.is-closed {
+  left: -100%;
+}
+
+.sidebar-wrap {
+  width: 100%;
+}
+
+.sidebar-user-icon {
+  font-size: 2rem;
+  position: absolute;
+  right: 10px;
+  cursor: pointer;
+}
+
+.sidebar-dropdown {
+  position: absolute;
+  top: 70px;
+  right: 0;
+  background: #fff;
+  width: 140px;
+  height: 40px;
+  box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.2);
+  overflow: auto;
+  border-radius: 6px;
+  text-align: center;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+}
+
+.sidebar-dropdown-link {
+  color: #031a56;
+  text-decoration: none;
+}
+
+.sidebar-logout-icon {
+  font-size: 1.5rem;
+  background: #031a56;
+  align-items: center;
+  vertical-align: middle;
+}
+
+.sidebar {
+  width: 250px;
+  background-color: #08031a41;
+  color: white;
+  padding: 20px;
+  position: fixed;
+  height: 100vh;
+  transition: transform 0.3s ease;
+  transform: translateX(0);
+}
+
+.sidebar.closed {
+  transform: translateX(-100%);
+}
+
+.sidebar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.sidebar-header button {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.sidebar-nav {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar-nav li a {
+  color: white;
+  text-decoration: none;
+  display: block;
+  padding: 10px 0;
+  transition: background-color 0.2s;
+}
+
+.sidebar-nav li a:hover {
+  background-color: #515f84;
+}
+
+.main-content {
+  margin-left: 250px;
+  padding: 20px;
+  transition: margin-left 0.3s ease;
+}
+
+.main-content.shifted {
+  margin-left: 0;
+}

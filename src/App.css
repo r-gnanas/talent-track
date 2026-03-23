@@ -1,0 +1,23 @@
+/* Filename: App.css */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.headerText {
+    text-align: center;
+    margin-left: 200px;
+    color: white;
+}
+
+.pageHeader {
+    text-align: center;
+}
+
+h3{
+  color:white;
+  text-align: center;
+  font-size: medium;
+}

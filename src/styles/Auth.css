@@ -1,0 +1,145 @@
+/* FULL PAGE */
+.auth-container {
+  display: flex;
+  height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+
+  /* Base gradient */
+  background: linear-gradient(135deg, #f6efe4, #eef2ff);
+
+  /* 🔥 BUBBLE EFFECT */
+  position: relative;
+  overflow: hidden;
+}
+
+/* 🔥 BACKGROUND BUBBLES */
+.auth-container::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+
+  background:
+    radial-gradient(circle at 20% 30%, rgba(255, 200, 150, 0.3) 60px, transparent 61px),
+    radial-gradient(circle at 40% 70%, rgba(255, 220, 180, 0.25) 80px, transparent 81px),
+    radial-gradient(circle at 70% 20%, rgba(255, 210, 170, 0.2) 50px, transparent 51px),
+    radial-gradient(circle at 85% 60%, rgba(255, 230, 200, 0.2) 70px, transparent 71px),
+     radial-gradient(circle at 15% 80%, rgba(255, 210, 160, 0.25) 55px, transparent 56px),
+    radial-gradient(circle at 55% 40%, rgba(255, 200, 170, 0.2) 65px, transparent 66px),
+    radial-gradient(circle at 40% 10%, rgba(230, 212, 161, 0.2) 85px, transparent 55px),
+    radial-gradient(circle at 75% 85%, rgba(255, 220, 190, 0.2) 75px, transparent 76px);
+
+
+  z-index: 0;
+}
+
+
+/* LEFT FORM */
+.auth-left {
+  flex: 1;
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.auth-left {
+  position: relative;
+  z-index: 1;
+}
+
+.auth-left h2 {
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.auth-left input {
+  margin-bottom: 15px;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: 0.2s;
+}
+
+
+
+.auth-left input:focus {
+  border-color: #5a67d8;
+  box-shadow: 0 0 4px rgba(90, 103, 216, 0.4);
+}
+
+.auth-left button {
+  padding: 12px;
+  background: linear-gradient(135deg, #5a67d8, #7f9cf5);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* RIGHT CURVED PANEL */
+.auth-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  background: linear-gradient(135deg, #5a67d8, #7f9cf5);
+
+  /* 🔥 INWARD CURVE */
+  clip-path: ellipse(85% 100% at 100% 50%);
+}
+
+/* RIGHT CONTENT */
+.auth-right-content {
+  text-align: center;
+}
+
+.auth-right h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.auth-right p {
+  margin-bottom: 20px;
+}
+
+.auth-right button {
+  padding: 10px 20px;
+  border: 1px solid white;
+  background: transparent;
+  color: white;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.error {
+  color: red;
+  font-size: 12px;
+  margin-top: 4px;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.forgot-password {
+  text-align: right;
+  margin-bottom: 10px;
+}
+
+.forgot-password span {
+  color: #4a90e2;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.forgot-password span:hover {
+  text-decoration: underline;
+}
+
+.info-msg {
+  display: block;
+  margin-top: 10px;
+  color: green;
+  font-size: 13px;
+}

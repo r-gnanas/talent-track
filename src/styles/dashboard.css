@@ -1,0 +1,79 @@
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 20px;
+  margin-left: 250px;
+  margin-top: 25px;
+}
+
+.dashboard-card {
+  padding: 20px;
+  border-radius: 10px;
+  color: #fff;
+  position: relative;
+  min-height: 120px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.dashboard-card-selected {
+  background: linear-gradient(135deg, #56ab2f, #a8e063);
+}
+
+.dashboard-card-progress {
+  background: linear-gradient(135deg, #208ae5, #00afff);
+}
+
+.dashboard-card-rejected {
+  background: linear-gradient(135deg, #e53935, #e35d5b);
+}
+
+.dashboard-value {
+  margin: 0;
+  font-size: 28px;
+}
+
+.dashboard-label {
+  margin: 5px 0 0;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.dashboard-icon-wrapper {
+  position: absolute;
+  right: 15px;
+  top: 15px;
+  font-size: 30px;
+  opacity: 0.3;
+}
+
+.dashboard-more-info {
+  margin-top: 10px;
+  font-size: 13px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.dashboard-more-info:hover {
+  text-decoration: underline;
+}
+
+.spin-animation {
+  animation: spin 2s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@media (max-width: 900px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+    margin-left: 0;
+  }
+}
